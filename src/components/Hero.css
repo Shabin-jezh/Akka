@@ -1,0 +1,280 @@
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero-bg-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(232,105,138,0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 20% 80%, rgba(212,175,122,0.10) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(192,73,106,0.10) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 60px 24px 80px;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.hero-tag {
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: #d4af7a;
+  background: rgba(212,175,122,0.10);
+  border: 1px solid rgba(212,175,122,0.25);
+  padding: 8px 22px;
+  border-radius: 99px;
+  animation: fadeSlideDown 1s ease both;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #ffffff 0%, #f4a7bb 40%, #d4af7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeSlideUp 1.2s 0.3s ease both;
+}
+
+.hero-title-akka {
+  display: block;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  background: linear-gradient(135deg, #e8698a 0%, #d4af7a 60%, #f4a7bb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 30px rgba(232,105,138,0.4));
+}
+
+.hero-emoji {
+  -webkit-text-fill-color: initial;
+  background: none;
+  font-size: 0.85em;
+}
+
+.wish-emoji {
+  font-style: normal;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-style: italic;
+  color: #e8c8d4;
+  line-height: 1.7;
+  animation: fadeSlideUp 1.2s 0.5s ease both;
+  max-width: 640px;
+}
+
+.tamil-wish {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #f4a7bb;
+  padding: 14px 28px;
+  background: rgba(232,105,138,0.08);
+  border: 1px solid rgba(232,105,138,0.2);
+  border-radius: 12px;
+  animation: fadeSlideUp 1.2s 0.7s ease both;
+  font-weight: 400;
+}
+
+/* ── Cake ─────────────────────────────────── */
+.cake-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  animation: fadeSlideUp 1.2s 0.9s ease both;
+}
+
+.cake {
+  cursor: pointer;
+  transition: transform 0.3s;
+  user-select: none;
+}
+.cake:hover { transform: scale(1.04); }
+.cake.blown .cake-top { filter: blur(0.5px); opacity: 0.8; }
+
+.cake-top {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  max-width: 340px;
+  margin: 0 auto 2px;
+  padding: 0 8px;
+}
+
+.candle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.candle-stick {
+  width: 7px;
+  height: 22px;
+  background: linear-gradient(180deg, #f9e4c8 0%, #e8c87a 100%);
+  border-radius: 3px 3px 2px 2px;
+}
+
+.flame {
+  width: 10px;
+  height: 16px;
+  background: radial-gradient(ellipse at 50% 80%, #fff4a0 0%, #ffb347 40%, #ff6b35 100%);
+  border-radius: 50% 50% 40% 40%;
+  position: relative;
+  animation: flicker 0.5s ease-in-out infinite alternate;
+  filter: drop-shadow(0 0 6px #ff9944);
+  margin-bottom: 0;
+}
+.flame-inner {
+  position: absolute;
+  inset: 3px 3px 4px 3px;
+  background: rgba(255,255,200,0.6);
+  border-radius: 50%;
+}
+
+@keyframes flicker {
+  0% { transform: scaleX(1) scaleY(1) rotate(-2deg); }
+  100% { transform: scaleX(0.85) scaleY(1.1) rotate(2deg); }
+}
+
+.cake-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 280px;
+  margin: 0 auto;
+}
+
+.cake-layer {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+.layer-top {
+  height: 52px;
+  background: linear-gradient(135deg, #f9c6d5 0%, #e8698a 100%);
+  border-radius: 8px 8px 2px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: #fff;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.layer-mid {
+  height: 38px;
+  background: linear-gradient(135deg, #f8d5a3 0%, #d4af7a 100%);
+  margin-top: 2px;
+  width: 95%;
+}
+
+.layer-bot {
+  height: 30px;
+  background: linear-gradient(135deg, #c8856a 0%, #a05040 100%);
+  margin-top: 2px;
+  width: 90%;
+  border-radius: 2px 2px 8px 8px;
+}
+
+.cake-hint, .cake-blown {
+  font-size: 1.1rem;
+  color: #d4af7a;
+  letter-spacing: 0.03em;
+  animation: pulse 2s ease infinite;
+}
+.cake-blown {
+  color: #e8698a;
+  animation: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+/* ── Scroll hint ──────────────────────────── */
+.hero-scroll-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  opacity: 0.5;
+  animation: fadeSlideUp 1.5s 1.2s ease both;
+}
+.scroll-text {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c9a0b0;
+}
+.scroll-arrow {
+  font-size: 1.2rem;
+  animation: bounce 1.5s ease infinite;
+  color: #e8698a;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+/* ── Confetti ─────────────────────────────── */
+.confetti-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 999;
+  overflow: hidden;
+}
+.confetti-piece {
+  position: absolute;
+  top: -20px;
+  animation: confettiFall var(--dur, 3s) var(--delay, 0s) ease-in forwards;
+}
+@keyframes confettiFall {
+  0% { transform: translateY(0) translateX(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(110vh) translateX(var(--x, 0)) rotate(var(--rot, 360deg)); opacity: 0; }
+}
+
+/* ── Shared anims ─────────────────────────── */
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.playfair { font-family: 'Playfair Display', serif; }
+.dancing { font-family: 'Dancing Script', cursive; }
+.cormorant { font-family: 'Cormorant Garamond', serif; }
+.tamil { font-family: 'Noto Sans Tamil', sans-serif; }
+.lato { font-family: 'Lato', sans-serif; }

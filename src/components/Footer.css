@@ -1,0 +1,91 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  padding: 80px 24px 60px;
+  text-align: center;
+  border-top: 1px solid rgba(232,105,138,0.2);
+  overflow: hidden;
+}
+
+.footer-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 100%, rgba(232,105,138,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.footer-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-hearts {
+  font-size: 1.6rem;
+  letter-spacing: 8px;
+  animation: heartbeat 2s ease infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+.footer-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  background: linear-gradient(135deg, #f4a7bb 0%, #e8698a 40%, #d4af7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 30px rgba(232,105,138,0.4));
+}
+
+.footer-sub {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #c9a0b0;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.footer-tamil {
+  font-size: 1rem;
+  color: #f4a7bb;
+  padding: 14px 24px;
+  background: rgba(232,105,138,0.08);
+  border: 1px solid rgba(232,105,138,0.2);
+  border-radius: 12px;
+  line-height: 1.8;
+}
+
+.footer-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 10px 24px;
+  border-radius: 99px;
+  font-size: 1rem;
+  color: #f4a7bb;
+}
+
+.footer-heart {
+  font-size: 1.2rem;
+  animation: heartbeat 1s ease infinite;
+}
+
+.footer-promise {
+  font-size: 1.3rem;
+  color: #e8698a;
+  opacity: 0.8;
+}
+
+.dancing { font-family: 'Dancing Script', cursive; }
+.cormorant { font-family: 'Cormorant Garamond', serif; }
+.tamil { font-family: 'Noto Sans Tamil', sans-serif; }

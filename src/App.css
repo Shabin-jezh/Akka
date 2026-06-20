@@ -1,0 +1,49 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ── Music toggle ─────────────────────────── */
+.music-btn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(13, 5, 8, 0.85);
+  border: 1px solid rgba(232, 105, 138, 0.4);
+  border-radius: 99px;
+  padding: 10px 18px 10px 14px;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 24px rgba(232, 105, 138, 0.25);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.2s;
+  color: #f4a7bb;
+}
+.music-btn:hover {
+  border-color: rgba(232, 105, 138, 0.8);
+  box-shadow: 0 4px 32px rgba(232, 105, 138, 0.45);
+  transform: scale(1.05);
+}
+
+.music-icon {
+  font-size: 1.2rem;
+  animation: musicPulse 1.8s ease infinite;
+}
+.music-btn:hover .music-icon {
+  animation: none;
+}
+
+.music-label {
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  color: #f4a7bb;
+}
+
+@keyframes musicPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
